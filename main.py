@@ -794,7 +794,7 @@ def _format_comic_text_and_image(server: str, comic_id: int, data: dict[str, Any
     return text, image_path
 
 
-@register("astrbot_plugin_bestdori_helper", "TTZW1001 and Codex", "Bestdori 查询助手", "3.2.0")
+@register("astrbot_plugin_bestdori_helper", "TTZW1001", "Bestdori 查询助手", "3.2.0")
 class BestdoriHelper(Star):
     def __init__(self, context: Context):
         super().__init__(context)
