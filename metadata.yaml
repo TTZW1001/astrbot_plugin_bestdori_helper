@@ -1,0 +1,8 @@
+name: astrbot_plugin_bestdori_helper
+display_name: Bestdori 查询助手
+author: TTZW1001
+desc: 使用 Bestdori 公开接口查询 bangdream 的角色、卡牌、活动、歌曲和漫画信息
+version: 3.2.0
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.22.3"
